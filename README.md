@@ -1,6 +1,8 @@
 # WeRead AI Brain — 微信读书 AI 阅读外脑
 
 > 不只是看数据，而是让 AI 替你想、替你连、替你重构知识
+>
+> 🔗 **[在线交互看板 Demo / Live Preview](https://yamyeed.github.io/weread-ai-brain/)**（内置完整示例数据，支持深浅色切换）
 
 你的微信读书里，是不是躺着几百条划线和想法，但从来没复盘过？
 
